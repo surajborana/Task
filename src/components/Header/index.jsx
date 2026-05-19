@@ -7,7 +7,7 @@ const Header = () => {
         <div className="flex justify-between items-center">
           {/*Logo */}
           <div className="">
-            <img src={logo} alt="" />
+            <img src={logo} alt="Logo" className="w-[170px] object-contain" />
           </div>
 
           {/*Navigation */}
